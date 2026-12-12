@@ -1,8 +1,20 @@
 {
   "name": "app-toolkit",
-  "version": "1.0.0",
-  "description": "Build apps with the Astryx design system, borrow patterns from awesome-ai-apps, and check/test everything with 53 Agency specialist agents.",
-  "author": { "name": "faygo3010" },
-  "keywords": ["astryx", "design-system", "agents", "testing", "review", "ai-apps"],
+  "version": "1.1.0",
+  "description": "Build apps with the Astryx design system, build small-business websites with business-website-builder, borrow patterns from awesome-ai-apps, and check/test everything with 53 Agency specialist agents.",
+  "author": {
+    "name": "faygo3010"
+  },
+  "keywords": [
+    "agents",
+    "ai-apps",
+    "astryx",
+    "design-system",
+    "nextjs",
+    "review",
+    "small-business",
+    "testing",
+    "website"
+  ],
   "license": "MIT"
 }

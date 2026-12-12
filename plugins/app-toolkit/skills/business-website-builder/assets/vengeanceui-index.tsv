@@ -1,0 +1,140 @@
+name	dependencies	description
+accordion	lucide-react, @radix-ui/react-accordion	
+agent-bento-grid	framer-motion, @phosphor-icons/react@^2.1.10	
+alert	class-variance-authority@^0.7.1	
+animated-button	framer-motion	
+animated-footer	gsap, next-themes	
+animated-number	framer-motion	
+animated-rays		
+animated-tooltip	framer-motion	
+ascii-glitch-ripple		
+aspect-ratio	@radix-ui/react-aspect-ratio	
+aurora-hero		
+avatar	@radix-ui/react-avatar	
+awwwards-nav	gsap, @phosphor-icons/react	
+badge	@radix-ui/react-slot, class-variance-authority@^0.7.1	
+books-showcase	three	
+border-beam		
+breadcrumb	lucide-react, @radix-ui/react-slot	
+button-group	@radix-ui/react-slot, class-variance-authority@^0.7.1	
+button	@radix-ui/react-slot, class-variance-authority@^0.7.1	
+calendar	lucide-react, react-day-picker@^10.0.1	
+candy-button		
+card		
+carousel	lucide-react, embla-carousel-react	
+chart	recharts@^3.10.1	
+checkbox	lucide-react, @radix-ui/react-checkbox	
+circular-gallery	gsap	
+code-block	shiki@^4.4.3	
+collapsible	@radix-ui/react-collapsible	
+command	lucide-react, cmdk	
+component-showcase	lucide-react	
+context-menu	lucide-react, @radix-ui/react-context-menu	
+copy-button	lucide-react	
+corner-button		
+creepy-button	framer-motion	
+cursor-card	framer-motion	
+cyber-glitch-text	framer-motion	
+diagonal-carousel	framer-motion, lucide-react	
+dialog	@radix-ui/react-dialog	
+drawer	vaul	
+dropdown-menu	lucide-react, @radix-ui/react-dropdown-menu	
+elastic-stack		
+empty	class-variance-authority@^0.7.1	
+expandable-bento-grid	framer-motion, lucide-react	
+faq-accordion		
+field	class-variance-authority@^0.7.1	
+flip-fade-text	framer-motion	
+flip-text		
+fluid-morph-bg	framer-motion	
+folder-preview	framer-motion	
+footer		
+form	react-hook-form, @radix-ui/react-label, @radix-ui/react-slot	
+fullscreen-preview		
+generate-button		
+github-button	react-icons@^5.7.0	
+glass-dock	framer-motion, gsap	
+glow-border-card		
+gooey-search	framer-motion	
+gooey-text-reveal	gsap, @gsap/react	
+highlight-grid		
+hover-card	@radix-ui/react-hover-card	
+image-reveal-list		
+image-scatter	gsap	
+image-trail	framer-motion	
+input-group	class-variance-authority@^0.7.1	
+input-otp	lucide-react, input-otp	
+input		
+interactive-book	framer-motion, lucide-react	
+interactive-hover-button	lucide-react	
+interactive-keyboard		
+interactive-particles	three, gsap	
+item	@radix-ui/react-slot, class-variance-authority@^0.7.1	
+kbd		
+kinetic-text-loader		
+label	@radix-ui/react-label	
+light-lines		
+line-hover-link		
+liquid-button	class-variance-authority, clsx, tailwind-merge	
+liquid-gradient	framer-motion	
+liquid-metal	@paper-design/shaders-react	
+liquid-ocean	@react-three/fiber@^9.8.1, three@^0.186.1	
+liquid-text	three@^0.186.1	
+logo-slider		
+masked-avatars	framer-motion	
+mega-menu-navbar	lucide-react	
+menubar	lucide-react, @radix-ui/react-menubar	
+model-viewer	three, @react-three/fiber, @react-three/drei	
+morph-text		
+morphing-disclosure	framer-motion, lucide-react	
+music-player	lucide-react	
+navigation-menu	lucide-react, @radix-ui/react-navigation-menu, class-variance-authority@^0.7.1	
+notch-navbar	framer-motion, lucide-react, next-themes	
+pagination	lucide-react	
+perspective-carousel	framer-motion, lucide-react	
+perspective-grid		
+pixelated-image-trail		
+pop-button		
+popover	@radix-ui/react-popover	
+pricing-section	framer-motion, @phosphor-icons/react	
+pricing-tiers	framer-motion, @phosphor-icons/react, clsx, tailwind-merge	
+progress	@radix-ui/react-progress	
+radial-glow-button		
+radio-group	lucide-react, @radix-ui/react-radio-group	
+research-bento-grid	framer-motion, react-icons	
+resizable	lucide-react, react-resizable-panels@^4.14.1	
+reveal-loader	gsap, @gsap/react	
+scroll-area	@radix-ui/react-scroll-area	
+scroll-dissolve-reveal	@react-three/fiber, @react-three/drei, three, framer-motion	
+search-modal	@phosphor-icons/react	
+select	lucide-react, @radix-ui/react-select	
+separator	@radix-ui/react-separator	
+share-sheet	framer-motion, qrcode-generator	
+shared-tooltip-avatars	framer-motion	
+sheet	lucide-react, @radix-ui/react-dialog	
+sidebar	lucide-react, @radix-ui/react-slot, class-variance-authority@^0.7.1	
+skeleton		
+slider	@radix-ui/react-slider	
+smooth-scroll	lenis@^1.3.26	
+social-flip-button	framer-motion, react-icons@^5.7.0	
+sonner	lucide-react, next-themes, sonner	
+spinner	lucide-react	
+spotlight-navbar	framer-motion	
+stacked-logos		
+stagger-text	framer-motion	
+staggered-grid	gsap, imagesloaded@^5.0.0, react-icons@^5.7.0	
+stats-counter	framer-motion	
+switch	@radix-ui/react-switch	
+table		
+tabs		
+team-reveal-grid		
+testimonials-card	framer-motion, lucide-react	
+testinomial-card2	react-icons@^5.7.0	
+textarea		
+toggle-group	@radix-ui/react-toggle-group, class-variance-authority@^0.7.1	
+toggle	@radix-ui/react-toggle, class-variance-authority@^0.7.1	
+tooltip	@radix-ui/react-tooltip	
+twisting-ribbon		
+typing-keyboard		
+verse-cards	gsap, lucide-react	
+wave-grid-background	three	

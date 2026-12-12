@@ -1,0 +1,74 @@
+/* Add inside @layer utilities (first block) and at top level (keyframes) in globals.css. */
+  /* Floating call button: a soft pulse ring (Uiverse.io-based, see FloatingCall). */
+  .call-fab::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 999px;
+    border: 2px solid var(--signal);
+    animation: call-pulse 2.4s var(--ease-fluid) infinite;
+    pointer-events: none;
+  }
+
+  /* Heart loader (Uiverse.io, FWDJc), scaled to sit inside a button. */
+  .heart-loader {
+    position: relative;
+    display: inline-block;
+    width: 18px;
+    height: 16px;
+    animation: heart-beat 1s infinite;
+  }
+  .heart-loader::before,
+  .heart-loader::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    width: 9px;
+    height: 14px;
+    border-radius: 9px 9px 0 0;
+    animation: heart-tint 1s infinite;
+  }
+  .heart-loader::before {
+    left: 9px;
+    transform: rotate(-45deg);
+    transform-origin: 0 100%;
+  }
+  .heart-loader::after {
+    left: 0;
+    transform: rotate(45deg);
+    transform-origin: 100% 100%;
+  }
+
+@keyframes call-pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+  70%,
+  100% {
+    transform: scale(1.55);
+    opacity: 0;
+  }
+}
+
+@keyframes heart-beat {
+  50% {
+    transform: scale(1.2);
+  }
+}
+
+@keyframes heart-tint {
+  0%,
+  100% {
+    background-color: var(--snow);
+  }
+  50% {
+    background-color: var(--glow);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .call-fab::before {
+    display: none;
+  }
+}

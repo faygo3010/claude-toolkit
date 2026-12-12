@@ -1,13 +1,17 @@
 {
   "name": "faygo-toolkit",
-  "owner": { "name": "faygo3010" },
-  "metadata": { "description": "Personal Claude Code toolkit for building and checking apps." },
+  "owner": {
+    "name": "faygo3010"
+  },
+  "metadata": {
+    "description": "Personal Claude Code toolkit for building and checking apps."
+  },
   "plugins": [
     {
       "name": "app-toolkit",
       "source": "./plugins/app-toolkit",
-      "description": "Astryx design system skill, 53 Agency specialist agents for checking and testing, and an index of 142 awesome-ai-apps patterns, with a workflow skill that uses all three on any app or feature.",
-      "version": "1.0.0"
+      "description": "Astryx design system skill, business-website-builder skill (interview \u2192 premium small-business site with scroll hero, admin panel and launch steps), 53 Agency specialist agents for checking and testing, and an index of 142 awesome-ai-apps patterns, with a workflow skill that uses them on any app or feature.",
+      "version": "1.1.0"
     }
   ]
 }
